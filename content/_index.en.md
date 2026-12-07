@@ -38,4 +38,13 @@ toc: false
 Amsterdam Student Association for **Interlinguistics**
 {class="main-quote transition"}
 
-...
+Saluton! Welcome to the website of the interlinguistics association of Amsterdam. Founded in 2026, we are hoping to create our own *amikaro* with anyone and everyone who has an interest in interlinguistics, psycholinguistics, and more specifically constructed languages and learning these. In this association, we speak Dutch, English, and Esperanto. If you are curious about us, sign up on the form!
+
+---
+
+# Amikaro
+*The story behind our name*
+
+We first crossed paths last February in an Esperanto course at the University of Amsterdam. What started as a shared interest in the language eventually turned into the idea behind Amikaro.
+
+The name comes from Esperanto, where amikaro means “a group of friends”. It’s the title of the textbook we used during the course, written by our professor, Dr. Federico Gobbo, to whom we owe everything we know about the language and interlinguistics.

@@ -22,9 +22,6 @@ languages:
         - name: Aanmelden
           pageRef: /aanmelden/
           weight: 2
-        - name: Contact
-          pageRef: /contact/
-          weight: 3
         - name: Language Switcher
           params:
             type: language-switch

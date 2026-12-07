@@ -38,7 +38,17 @@ toc: false
 Amsterdamse Studentenvereniging voor **Interlinguïstiek**
 {class="main-quote transition"}
 
-test
+Saluton! Welkom op de website van de interlinguïstiekvereniging van Amsterdam. We zijn opgericht in 2026, en we hopen onze eigen *amikaro* te maken met iedereen die geïnteresseerd is in interlinguïstiek, psycholinguïstiek, en meer specifiek kunsttalen en het leren van deze. Binnen deze vereniging spreken we Nederlands, Engels, en Esperanto. Nieuwsgierig geworden? Meld je dan aan via het aanmeldingsformulier!
+
+---
+
+# Amikaro
+*Het verhaal achter onze naam*
+
+We ontmoetten elkaar afgelopen februari voor het eerst tijdens het vak Esperanto op de Universiteit van Amsterdam. Wat begon als een gedeelde interesse in taal, groeide langzaamaan uit tot het idee voor Amikaro.
+
+De naam komt uit het Esperanto, waarin Amikaro ‘een groep vrienden’ betekent. Het is bovendien de titel van het lesboek dat we tijdens het vak gebruikten, geschreven door onze professor dr. Federico Gobbo. Aan hem hebben we al onze kennis over Esperanto en interlinguïstiek te danken.
+
 
 
 
